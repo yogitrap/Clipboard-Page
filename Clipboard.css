@@ -1,0 +1,342 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden !important;
+}
+:root{
+    --hc:#595e63;
+}
+p{
+    color: #c5c7ca;
+}
+.container{
+    overflow: hidden;
+}
+.background{
+    background-image: url(bg-header-desktop.png);
+    width: 100vw;
+    height: 20vh;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 0;
+    background-size: cover;
+}
+
+.download_info{
+    position: relative;
+    display: flex;
+    align-items: center;
+    transform: translateX(-50%);
+    left: 50%;
+    width: 500px;
+    flex-direction: column;
+    top: 10vh;
+    text-align: center;
+}
+h1{
+    color: var(--hc);
+    margin-bottom: 0;
+    margin-top: 5%;
+}
+.icon{
+    background-image: url(logo.svg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 80px;
+    width: 80px;
+}
+.download_buttons{
+    display: flex;
+    justify-content: space-between;
+    width: 400px;
+    height: 44px;
+    margin-top: 7.5%;
+}
+.download_buttons a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: calc(100% - 5%);
+    height: 100%;
+    text-decoration: none;
+    color: white;
+    border-radius: 9999px;
+}
+
+.button_one{
+    background-color: #26bba2;
+    margin-right: 2.5%;
+}
+
+.button_two{
+    background-color: #6174ff;
+    margin-left: 2.5%;
+}
+
+#special_text{
+    position: relative;
+    text-align: center;
+    width: 500px;
+    transform: translateX(-50%);
+    left: 50%;
+    margin-top: 15%;
+    margin-bottom: 10%;
+}
+
+h2{
+    color: var(--hc);
+    font-weight: bolder;
+}
+
+.search{
+    width: 90%;
+    display: flex;
+    height: calc(100vh / 3);
+    justify-content: space-between;
+}
+
+.computer{
+    height: 100%;
+    width: 50%;
+    background-image: url(image-computer.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+h4{
+    margin-bottom: 0;
+    color: var(--hc);
+}
+
+.search_types{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 45%;
+}
+.search_types p {
+    margin-bottom: 0;
+}
+.tablet{
+    position: relative;
+    background-image: url(image-devices.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    width: 80%;
+    height: 30vh;
+    background-position: 50%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.Supercharge{
+    margin-bottom: 5% !important;
+}
+.features{
+    display: flex;
+    justify-content: space-between;
+    width: 80vw;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-bottom: 10%;
+}
+.features > *{
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-items: center;
+    width: calc(100% / 3 - 5%);
+}
+.features * h3{
+    margin-bottom: 0;
+    margin-top: 15%;
+}
+.features * [class*=icon]{
+    height: 40px;
+    width: 40px;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.iconB{
+    background-image: url(icon-blacklist.svg);
+}
+
+.iconP{
+    background-image: url(icon-text.svg);
+}
+.iconS{
+    background-image: url(icon-preview.svg);
+
+}
+
+.availability{
+    width: 80vw;
+    display: flex;
+    justify-content: space-between;
+    left: 50%;
+    position: relative;
+    transform: translateX(-50%);
+}
+.availability > *{
+    width: calc(100% / 5 - 5%);
+    height: 10vh;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.availability .google{
+    background-image: url(logo-google.png);
+}
+
+.availability .IDM{
+    background-image: url(logo-ibm.png);
+}
+
+.availability .Microsoft{
+    background-image: url(logo-microsoft.png);
+}
+
+.availability .hawlet{
+    background-image: url(logo-hp.png);
+}
+
+.availability .vector{
+    background-image: url(logo-vector-graphics.png);
+}
+
+footer{
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100vw;
+    height: fit-content;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: #f5f6f8;
+    float: left;
+}
+.download_info:last-of-type{
+    margin-bottom: calc(44px + 14.5%);
+}
+
+.logo{
+    height: 50px;
+    width: 50px;
+}
+
+footer .info{
+    display: grid;
+    grid-template-columns: repeat(3,auto);
+    row-gap: 20px;
+    column-gap: 60px;
+}
+
+footer .info div{
+    color: #949599;
+}
+
+.social_media div{
+    display: inline-block;
+    height: 30px;
+    width: 30px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position:0;
+}
+.social_media div:not(:last-child){
+    margin-right: 15px;
+}
+.facebook{
+    background-image: url(icon-facebook.svg);
+}
+
+.twitter{
+    background-image: url(icon-twitter.svg);
+}
+
+.instagram{
+    background-image: url(icon-instagram.svg);
+}
+
+@media (max-width:600px){
+    *{
+        flex-direction: column;
+    }
+    .download_info{
+        width: 80%;
+    }
+    .download_buttons{
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+        height: 100px;
+    }
+    .download_buttons a{
+        width: 100%;
+        height: calc(50% - 5%);
+        margin: 0;
+    }
+    #special_text{
+        width: 80%;
+    }
+    .container .track{
+        margin-top: calc(15% + 200px) !important;
+    }
+    .search{
+        position: relative;
+        width: 80%;
+        transform: translateX(-50%);
+        left: 50%;
+        height: 100vh;
+        text-align: center;
+    }
+    .computer{
+        background-position:50%;
+    }
+    .search div{
+        width: 100%;
+    }
+    .search .computer{
+        height: 50%;
+    }
+    .search_types{
+        overflow: clip;
+        height: fit-content;
+    }
+    .search_types p{
+        justify-content:center;
+    }
+    .search_types div{
+        width: fit-content;
+        height: fit-content;
+        margin: 5%;
+        overflow: clip;
+    }
+    .features{
+        align-items: center;
+    }
+    .features div{
+        width: 100%;
+    }
+    .availability div{
+        width: 100%;
+        margin-bottom: 10vh;
+        background-position-x:50% ;
+    }
+    footer{
+        text-align: center;
+        padding-top:10vh ;
+        padding-bottom: 10vh;
+    }
+    .info{
+        display: flex!important;
+    }
+
+    .social_media div:not(:last-child){
+        margin-right: 30px;
+    }
+    footer div{
+        margin: 10px;
+    }
+}
